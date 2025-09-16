@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YΛKIƬӨЯI - Pianist & Web Developer</title>
+  <style>
+    /* Reset & base */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: #f0f0f0;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+    }
+    a {
+      color: #ffd700;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+    a:hover,
+    a:focus {
+      color: #ffa500;
+      outline: none;
+    }
+    header {
+      width: 100%;
+      max-width: 900px;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+      letter-spacing: 0.1em;
+    }
+    header p {
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: #ddd;
+    }
+    nav {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      font-weight: 600;
+      font-size: 1.1rem;
+      padding: 8px 15px;
+      border: 2px solid transparent;
+      border-radius: 25px;
+      background-color: rgba(255, 255, 255, 0.1);
+      box-shadow: 0 0 8px rgba(255, 255, 255, 0.15);
+    }
+    nav a:hover {
+      background-color: #ffd700;
+      color: #1e3c72;
+      box-shadow: 0 0 12px #ffd700;
+    }
+    main {
+      width: 100%;
+      max-width: 900px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 15px;
+      padding: 25px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #ffd700;
+      padding-bottom: 5px;
+      letter-spacing: 0.05em;
+    }
+    #about p {
+      font-size: 1.15rem;
+      margin-bottom: 20px;
+      max-width: 600px;
+    }
+    #about img {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px #ffd700;
+      display: block;
+      margin: 0 auto;
+    }
+    #projects ul {
+      list-style: none;
+      padding-left: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 400px;
+      margin: 0 auto;
+    }
+    #projects li {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 15px 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(255, 215, 0, 0.4);
+      transition: background-color 0.3s ease;
+      text-align: center;
+    }
+    #projects li:hover {
+      background: #ffd700;
+    }
+    #projects li a {
+      color: #1e3c72;
+      font-weight: 700;
+      font-size: 1.2rem;
+    }
+    #contact p {
+      font-size: 1.2rem;
+      text-align: center;
+    }
+    #contact a {
+      font-weight: 700;
+      font-size: 1.3rem;
+      color: #ffd700;
+    }
+    #contact a:hover {
+      color: #ffa500;
+    }
+    footer {
+      margin-top: auto;
+      padding: 15px 0;
+      color: #bbb;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      nav {
+        gap: 15px;
+      }
+      #projects ul {
+        max-width: 100%;
+      }
+      #about img {
+        max-width: 100%;
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>YΛKIƬӨЯI</h1>
+    <p>jmili yassin</p>
+    <p>Pianist & Web Developer</p>
+    <nav>
+      <a href="#about" aria-label="About Me Section">About Me</a>
+      <a href="#projects" aria-label="Projects Section">Projects</a>
+      <a href="#contact" aria-label="Contact Section">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" tabindex="0">
+      <h2>About Me</h2>
+      <p>
+        I am a passionate pianist and a skilled web developer. I love creating beautiful music and elegant websites.
+      </p>
+      <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=600&q=80" alt="Pianist playing piano" />
+    </section>
+
+    <section id="projects" tabindex="0">
+      <h2>Projects</h2>
+      <ul>
+        <li>
+          <a href="https://jmiliyassin.github.io/ESC/ESC.html" target="_blank" rel="noopener noreferrer" aria-label="View ESC Project">ESC Project</a>
+        </li>
+        <li>
+          <a href="https://jmiliyassin.github.io/CTIE/ETIC.html.html" target="_blank" rel="noopener noreferrer" aria-label="View ETIC Project">ETIC Project</a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact" tabindex="0">
+      <h2>Contact Me</h2>
+      <p>
+        You can reach me on Instagram:
+        <a href="https://www.instagram.com/real___yassin/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Profile">@real___yassin</a>
+      </p>
+      <p>
+        <a href="https://www.instagram.com/real___yassin/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Profile">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Instagram_logo_2016.svg/120px-Instagram_logo_2016.svg.png" alt="Instagram Logo" style="width:40px; vertical-align: middle;"/>
+        </a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 YΛKIƬӨЯI. All rights reserved.
+  </footer>
+</body>
+</html>
